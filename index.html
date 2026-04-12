@@ -23,7 +23,7 @@
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: "Georgia", "Times New Roman", serif;
+      font-family: "Georgia", "Times New Roman", "serif";
       color: var(--text);
       background:
         radial-gradient(circle at top left, rgba(184,138,92,0.14), transparent 28%),
@@ -194,15 +194,16 @@
 
     .section-title {
       font-size: clamp(2rem, 4vw, 3rem);
-      margin: 0 0 12px;
+      margin: 0 0 10px;
       font-weight: 500;
+      letter-spacing: -0.02em;
     }
 
     .section-text {
       max-width: 760px;
       color: var(--muted);
-      font-size: 1.05rem;
-      margin-bottom: 26px;
+      font-size: 1.02rem;
+      margin-bottom: 22px;
     }
 
     .grid-3, .grid-2 {
@@ -218,7 +219,7 @@
       border: 1px solid rgba(255,255,255,0.65);
       box-shadow: var(--shadow);
       border-radius: var(--radius);
-      padding: 26px;
+      padding: 24px;
       backdrop-filter: blur(12px);
     }
 
@@ -245,10 +246,10 @@
 
     .timeline-item {
       display: grid;
-      grid-template-columns: 96px 1fr;
-      gap: 18px;
+      grid-template-columns: 88px 1fr;
+      gap: 16px;
       align-items: start;
-      padding: 18px;
+      padding: 16px;
       border-radius: 18px;
       background: rgba(255,255,255,0.55);
       border: 1px solid var(--line);
@@ -271,7 +272,7 @@
       background: rgba(255,255,255,0.62);
       border: 1px solid var(--line);
       border-radius: 20px;
-      padding: 20px 16px;
+      padding: 18px 14px;
       text-align: center;
     }
 
@@ -310,7 +311,7 @@
       color: var(--text);
     }
 
-    textarea { min-height: 120px; resize: vertical; }
+    textarea { min- resize: vertical; }
 
     .small-note {
       font-size: 0.9rem;
@@ -348,7 +349,7 @@
         grid-template-columns: 1fr;
       }
       .hero-copy { padding: 52px 28px; }
-      .hero-side { min-height: 340px; }
+      .hero-side { min- }
       .countdown { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .timeline-item { grid-template-columns: 1fr; gap: 8px; }
     }
@@ -372,7 +373,237 @@
   box-shadow: 0 8px 20px rgba(0,0,0,0.15);
   transition: 0.3s;
 }
-.map-btn:hover { transform: scale(1.05); }
+.map-btn:hover { transform: translateY(-2px); }
+
+.map-btn,
+.btn {
+  white-space: nowrap;
+}
+
+
+.form-container{
+  background: linear-gradient(180deg, rgba(255,255,255,0.74), rgba(255,255,255,0.60));
+  border: 1px solid rgba(255,255,255,0.78);
+  border-radius: 28px;
+  padding: 12px;
+  box-shadow: 0 16px 38px rgba(76, 56, 40, 0.10);
+}
+.form-frame-wrap{
+  overflow: hidden;
+  border-radius: 22px;
+  background: rgba(255,255,255,0.92);
+  border: 1px solid rgba(120, 92, 70, 0.10);
+}
+.form-iframe{
+  width: 100%;
+  min-
+  border: 0;
+  display: block;
+  background: white;
+}
+.form-note{
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.map-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:14px;
+}
+.info-card p{ margin: 0 0 10px; }
+.info-card{padding:18px !important;}
+.info-card h3{ margin-bottom: 14px; }
+.info-card strong{ color: var(--accent-dark); }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 180px;
+  gap: 16px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255,255,255,0.7);
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+}
+
+.gallery-item.large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.gallery-item.vertical {
+  grid-row: span 3;
+}
+
+.gallery-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(47,42,40,0.28));
+}
+
+.gallery-label {
+  position: absolute;
+  left: 18px;
+  bottom: 16px;
+  z-index: 1;
+  color: white;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 960px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 260px;
+  }
+
+  .gallery-item.large,
+  .gallery-item.vertical {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+}
+
+.embed-map{
+  width:100%;
+  
+  border:0;
+  border-radius:24px;
+  box-shadow: var(--shadow);
+}
+
+.gift-box{
+  display:grid;
+  gap:14px;
+}
+.gift-note{
+  background: rgba(255,255,255,0.55);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 18px;
+}
+.calendar-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:16px;
+}
+.whatsapp-float{
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 58px;
+  
+  border-radius: 50%;
+  background: #25D366;
+  color: white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+  font-size: 28px;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.18);
+  z-index: 50;
+  transition: transform 0.2s ease;
+}
+.whatsapp-float:hover{ transform: translateY(-3px) scale(1.03); }
+
+.reveal{
+  opacity:0;
+  transform: translateY(18px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.reveal.visible{
+  opacity:1;
+  transform: translateY(0);
+}
+
+@media (max-width: 960px) {
+  .gallery-grid{ grid-template-columns:1fr; }
+}
+
+
+
+@media (max-width: 960px) {
+  .hero-actions,
+  .map-links,
+  .calendar-links{
+    gap: 10px;
+  }
+  .map-btn,
+  .btn{
+    width: 100%;
+    justify-content: center;
+  }
+  .info-card{ padding: 20px !important; }
+}
+
+
+
+
+
+/* Final sizing fixes */
+.form-container{
+  padding: 12px;
+}
+.form-frame-wrap{
+  border-radius: 22px;
+  overflow: hidden;
+}
+.form-iframe{
+  width: 100%;
+  height: 760px !important;
+  min-height: 760px !important;
+  border: 0;
+  display: block;
+  background: #fff;
+}
+
+.info-card{
+  padding: 18px !important;
+  height: fit-content !important;
+  min-height: 0 !important;
+  align-self: start !important;
+}
+.info-card p{
+  margin: 0 0 10px 0 !important;
+}
+.info-card p:last-of-type{
+  margin-bottom: 0 !important;
+}
+
+#rsvp .grid-2{
+  align-items: start !important;
+}
+
+@media (max-width: 960px){
+  .form-iframe{
+    height: 680px !important;
+    min-height: 680px !important;
+  }
+}
+
+@media (max-width: 640px){
+  .form-iframe{
+    height: 620px !important;
+    min-height: 620px !important;
+  }
+}
 
 </style>
 </head>
@@ -383,6 +614,7 @@
       <div class="menu">
         <a href="#historia">A nossa história</a>
         <a href="#dia">O grande dia</a>
+        <a href="#galeria">Galeria</a>
         <a href="#agenda">Programa</a>
         <a href="#rsvp">Confirmar presença</a>
       </div>
@@ -415,7 +647,7 @@
   </header>
 
   <main class="container">
-    <section id="historia">
+    <section id="historia" class="reveal">
       <h2 class="section-title">Uma história de amor, família e bênção</h2>
       <p class="section-text">
         Este dia junta dois momentos inesquecíveis: a união de Edgar e Vanessa e o batizado do pequeno Martim.
@@ -437,7 +669,34 @@
       </div>
     </section>
 
-    <section id="dia">
+    
+<section id="galeria" class="reveal">
+  <h2 class="section-title">Galeria</h2>
+  <p class="section-text">
+    Alguns momentos da nossa história ❤️
+  </p>
+
+  <div class="gallery-grid">
+    <div class="gallery-item large" style="background-image:url('https://i.postimg.cc/zGySVGvt/sessao-2.jpg')">
+      <div class="gallery-label">O nosso amor 🤍</div>
+    </div>
+
+    <div class="gallery-item vertical" style="background-image:url('https://i.postimg.cc/ZKqGR6SP/pedido-casamento.jpg')">
+      <div class="gallery-label">O pedido 💍</div>
+    </div>
+
+    <div class="gallery-item" style="background-image:url('https://i.postimg.cc/L5BDmCCm/danca.jpg')">
+      <div class="gallery-label">A nossa 1ª Dança 💃🏼</div>
+    </div>
+
+    <div class="gallery-item" style="background-image:url('https://i.postimg.cc/7LFyphJh/1natal.jpg')">
+      <div class="gallery-label">O nosso 1ºNatal em familia 🎄</div>
+    </div>
+  </div>
+</section>
+
+
+    <section id="dia" class="reveal">
       <h2 class="section-title">O grande dia</h2>
       <div class="grid-2">
         <div class="card">
@@ -460,10 +719,9 @@
       </div>
     </section>
 
-    <section id="agenda">
+    <section id="agenda" class="reveal">
       <h2 class="section-title">Programa do evento</h2>
-      <p class="section-text">
-      </p>
+      
       <div class="card">
         <div class="timeline">
           <div class="timeline-item">
@@ -498,11 +756,14 @@
       </div>
     </section>
 
-    <section>
+    <section class="reveal">
       <div class="grid-2">
         <div class="card">
           <h3>Dress code</h3>
           <p class="meta">Elegante / formal. Tons suaves e festivos combinam lindamente com o ambiente da celebração.</p>
+          <div class="calendar-links">
+            <a class="btn secondary" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Casamento+Edgar+%26+Vanessa+e+Batizado+do+Martim&dates=20270731T120000/20270731T230000&details=Casamento+e+Batizado+na+Guarda&location=Se+Catedral+da+Guarda%2C+Guarda%2C+Portugal">Adicionar ao Google Calendar</a>
+          </div>
         </div>
         <div class="card">
           <h3>Mensagem aos convidados</h3>
@@ -511,46 +772,52 @@
       </div>
     </section>
 
-    <section id="rsvp">
+    <section id="rsvp" class="reveal">
       <h2 class="section-title">Confirmar presença</h2>
-      <p class="section-text">
-      </p>
+      
       <div class="grid-2">
         <div class="card">
-          <iframe 
-  src="https://docs.google.com/forms/d/e/1FAIpQLSdjIEWRaCQuVtNatRs9FLSx1JUaeKb3ByUljqt0YQZFXrss_g/viewform?embedded=true" 
-  width="100%" 
-  height="650" 
-  frameborder="0" 
-  marginheight="0" 
-  marginwidth="0">
-A carregar…
-</iframe>
+          <div class="form-container">
+  <p class="form-note">Preenche o formulário abaixo para confirmares a tua presença.</p>
+  <div class="form-frame-wrap">
+    <iframe
+      src="https://docs.google.com/forms/d/e/1FAIpQLSdjIEWRaCQuVtNatRs9FLSx1JUaeKb3ByUljqt0YQZFXrss_g/viewform?embedded=true"
+      class="form-iframe"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+      A carregar…
+    </iframe>
+  </div>
+</div>
         </div>
-        <div class="card">
+        <div class="card info-card">
           <h3>Informações úteis</h3>
           <p><span class="highlight">Prazo para confirmar:</span> 31 de maio de 2027</p>
           <p><span class="highlight">Contacto dos noivos:</span> 
             Noivo - 938908509 | Noiva - 967263893
           </p>
-          <p><span class="highlight">Morada / mapa:</span><br>
-            <strong>Cerimónia:</strong> Sé-Catedral da Guarda<br>
-            Largo da Sé, 6300-754 Guarda, Portugal<br><br>
-            <strong>Festa:</strong> Quinta da Ponte<br>
+          <p><span class="highlight">Cerimónia:</span><br>
+            Sé-Catedral da Guarda<br>
+            Largo da Sé, 6300-754 Guarda, Portugal
+          </p>
+          <p><span class="highlight">Festa:</span><br>
+            Quinta da Ponte<br>
             6300-035 Guarda, Portugal
           </p>
-          <a href="https://www.google.com/maps?q=Sé-Catedral+da+Guarda" target="_blank" class="map-btn">📍 Ver Igreja no GPS</a>
-          <br><br>
-          <a href="https://www.google.com/maps?q=Quinta+da+Ponte+Guarda" target="_blank" class="map-btn">🌿 Ver Quinta no GPS</a>
-          <div class="hero-actions" style="margin-top:18px;">
-            <a class="btn secondary" href="https://maps.google.com" target="_blank" rel="noopener">Abrir mapa</a>
+          <div class="map-links">
+            <a href="https://www.google.com/maps?q=Sé-Catedral+da+Guarda" target="_blank" class="map-btn">⛪ Ver Igreja no GPS</a>
+            <a href="https://www.google.com/maps?q=Quinta+da+Ponte+Guarda" target="_blank" class="map-btn">🌿 Ver Quinta no GPS</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
+
+  <a class="whatsapp-float" href="https://wa.me/351938908509" target="_blank" rel="noopener" aria-label="Falar por WhatsApp">💬</a>
+
   <footer class="footer">
+
     <p><strong>Edgar, Vanessa & Martim</strong></p>
     <p>Obrigado por fazeres parte deste dia tão especial.</p>
   </footer>
@@ -584,28 +851,14 @@ A carregar…
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    document.getElementById('rsvpForm').addEventListener('submit', function (e) {
-      e.preventDefault();
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.12 });
 
-      const nome = document.getElementById('nome').value.trim();
-      const telefone = document.getElementById('telefone').value.trim();
-      const presenca = document.getElementById('presenca').value;
-      const acompanhantes = document.getElementById('acompanhantes').value || '0';
-      const restricoes = document.getElementById('restricoes').value.trim();
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-      const subject = encodeURIComponent('RSVP - Casamento Edgar & Vanessa e Batizado do Martim');
-      const body = encodeURIComponent(
-        `Nome: ${nome}\n` +
-        `Telefone: ${telefone}\n` +
-        `Presença: ${presenca}\n` +
-        `N.º de acompanhantes: ${acompanhantes}\n` +
-        `Restrições/Observações: ${restricoes}`
-      );
-
-      document.getElementById('successMsg').style.display = 'block';
-
-      window.location.href = `mailto:exemplo@email.com?subject=${subject}&body=${body}`;
-    });
   </script>
 </body>
 </html>
